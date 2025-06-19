@@ -1,5 +1,3 @@
-# SMPP Connection DSN Format
-
 ## Design Philosophy
 The DSN (Data Source Name) format was introduced to simplify SMPP connection configuration while enforcing strict typing. 
 This replaces the previous approach where:
